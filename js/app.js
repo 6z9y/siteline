@@ -30,7 +30,7 @@
     t.textContent = m;
     t.hidden = false;
     clearTimeout(toast.h);
-    toast.h = setTimeout(() => (t.hidden = true), 2200);
+    toast.h = setTimeout(() => (t.hidden = true), 3000);
   }
   function parseShape(s) {
     if (!s) return null;
