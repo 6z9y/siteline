@@ -1,6 +1,6 @@
 /* Landing page */
 .landing {
-  --red: #ff4655;
+  --red: #a3adb5;
   --navy: #0f1923;
   --bone: #ece8e1;
   --head: "Barlow Condensed", "Arial Narrow", "Geist", system-ui, sans-serif;
@@ -8,7 +8,7 @@
   inset: 0;
   z-index: 40;
   overflow-y: auto;
-  background: var(--bone);
+  background: var(--red);
   color: var(--navy);
   font-size: 16px;
   line-height: 1.55;
