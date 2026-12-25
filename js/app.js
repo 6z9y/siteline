@@ -561,7 +561,7 @@
       const col = teamCol(it.team);
       return {
         L: "icons",
-        h: `<g class="it" data-id="${it.id}" transform="${tr}"${o}><g transform="${upr()}"><circle r="19" fill="#0b0c0e" stroke="${col}" stroke-width="2.6"/><image href="${asset.ag(it.agent)}" x="-16.5" y="-16.5" width="33" height="33" clip-path="url(#cpAg)"${it.team === "e" ? ' opacity=".8"' : ""}/></g></g>`,
+        h: `<g class="it" data-id="${it.id}" transform="${tr}"${o}><g transform="${upr()}"><circle r="19" fill="#0f1923" stroke="${col}" stroke-width="2.6"/><image href="${asset.ag(it.agent)}" x="-16.5" y="-16.5" width="33" height="33" clip-path="url(#cpAg)"${it.team === "e" ? ' opacity=".8"' : ""}/></g></g>`,
       };
     }
     if (it.t === "abil") {
@@ -575,7 +575,7 @@
               h: `<g class="it" data-id="${it.id}" transform="${tr}"${o}><g transform="rotate(${it.rot || 0})">${shapeSVG(sh, col, upm())}</g></g>`,
             }
           : null,
-        h: `<g class="it" data-id="${it.id}" transform="${tr}"${o}><g transform="${upr()}"><circle r="12" fill="#0b0c0e" stroke="${col}" stroke-width="1.8"/><image href="${asset.ab(it.agent, it.slot)}" x="-8" y="-8" width="16" height="16"/></g></g>`,
+        h: `<g class="it" data-id="${it.id}" transform="${tr}"${o}><g transform="${upr()}"><circle r="12" fill="#0f1923" stroke="${col}" stroke-width="1.8"/><image href="${asset.ab(it.agent, it.slot)}" x="-8" y="-8" width="16" height="16"/></g></g>`,
       };
     }
     if (it.t === "vis") {
@@ -1812,7 +1812,7 @@
         fix = s => s.replace(/var\(--([a-z-]+)\)/g, (m, n) => v.getPropertyValue("--" + n).trim() || "#fff");
       const m = MAPM[S.strat.map] || MAPS[0],
         p = ph();
-      const xml = `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1000 1100"><style>.mapimg{opacity:.5}.site{font:700 46px Arial,sans-serif;fill:#fff;fill-opacity:.16}.spawn{font:600 10.5px monospace;letter-spacing:.12em;fill:#8f8e8a}.tx{font:600 17px Arial,sans-serif;paint-order:stroke;stroke:#0b0c0e;stroke-width:4px}</style>${fix(svg.querySelector("defs").outerHTML)}<rect width="1000" height="1100" fill="#0b0c0e"/><g transform="rotate(${S.strat.rot || 0} 500 500)">${fix(inner)}</g><text x="28" y="1052" fill="#ecebe8" font-family="Arial" font-weight="700" font-size="24">${esc(S.strat.name || "")}</text><text x="28" y="1080" fill="#8f8e8a" font-family="Arial" font-size="15">${esc(m.name)} · ${S.strat.side === "def" ? "CT" : "T"}</text></svg>`;
+      const xml = `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1000 1100"><style>.mapimg{opacity:.5}.site{font:700 46px Arial,sans-serif;fill:#fff;fill-opacity:.16}.spawn{font:600 10.5px monospace;letter-spacing:.12em;fill:#8f8e8a}.tx{font:600 17px Arial,sans-serif;paint-order:stroke;stroke:#0f1923;stroke-width:4px}</style>${fix(svg.querySelector("defs").outerHTML)}<rect width="1000" height="1100" fill="#0f1923"/><g transform="rotate(${S.strat.rot || 0} 500 500)">${fix(inner)}</g><text x="28" y="1052" fill="#ecebe8" font-family="Arial" font-weight="700" font-size="24">${esc(S.strat.name || "")}</text><text x="28" y="1080" fill="#8f8e8a" font-family="Arial" font-size="15">${esc(m.name)} · ${S.strat.side === "def" ? "CT" : "T"}</text></svg>`;
       const u = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml" })),
         img = new Image();
       await new Promise((r, j) => {

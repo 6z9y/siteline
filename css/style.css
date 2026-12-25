@@ -25,14 +25,15 @@ img {
 }
 
 :root {
-  --bg: #000000;
-  --glass: rgba(12, 12, 14, 0.88);
-  --glass2: #18181b;
+  --bg: #0f1923;
+  --panel: #16232f;
+  --glass: rgba(22, 35, 47, 0.92);
+  --glass2: #22323f;
   --hair: rgba(255, 255, 255, 0.07);
   --hair2: rgba(255, 255, 255, 0.12);
   --fg: #ecebe8;
-  --muted: #8f8e8a;
-  --dim: #5f5e5b;
+  --muted: #9aa5ae;
+  --dim: #7f8b95;
   --accent: #d8b46a;
   --accent-ink: #1a1407;
   --ally: #5cc8bd;
@@ -134,7 +135,7 @@ button {
 .tx {
   font: 600 17px var(--f);
   paint-order: stroke;
-  stroke: #0b0c0e;
+  stroke: var(--bg);
   stroke-width: 4px;
 }
 .selbox {
@@ -146,7 +147,7 @@ button {
 }
 .handle {
   fill: var(--accent);
-  stroke: #0b0c0e;
+  stroke: var(--bg);
   stroke-width: 2;
   cursor: grab;
 }
@@ -361,7 +362,7 @@ button {
   height: 14px;
   border-radius: 50%;
   box-shadow:
-    0 0 0 2px #17181b,
+    0 0 0 2px var(--panel),
     0 0 0 3px var(--hair2);
 }
 .cpop {
@@ -372,7 +373,7 @@ button {
   gap: 6px;
   padding: 8px;
   z-index: 7;
-  background: #18181b;
+  background: var(--panel);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
@@ -383,7 +384,7 @@ button {
 }
 .cpop button[aria-pressed="true"] {
   box-shadow:
-    0 0 0 2px #17181b,
+    0 0 0 2px var(--panel),
     0 0 0 3.5px var(--fg);
 }
 .tip {
@@ -505,7 +506,7 @@ button {
   height: 7px;
   border-radius: 50%;
   background: var(--ok);
-  box-shadow: 0 0 0 2px #17181b;
+  box-shadow: 0 0 0 2px var(--panel);
 }
 .sinfo {
   min-width: 0;
@@ -685,8 +686,8 @@ button {
   height: 22px;
   border-radius: 6px;
   margin-left: -5px;
-  box-shadow: 0 0 0 2px #0c0c0e;
-  background: #18181b;
+  box-shadow: 0 0 0 2px var(--panel);
+  background: var(--panel);
 }
 .ci .ims img:first-child {
   margin-left: 0;
@@ -1058,7 +1059,7 @@ button {
 .modal {
   position: fixed;
   inset: 0;
-  background: rgba(5, 5, 6, 0.6);
+  background: rgba(7, 12, 17, 0.65);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   display: grid;
@@ -1068,7 +1069,7 @@ button {
     max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
 }
 .dlg {
-  background: #0c0c0e;
+  background: var(--panel);
   border: 1px solid var(--hair);
   border-radius: 18px;
   width: min(980px, 100%);
@@ -1123,7 +1124,7 @@ button {
   overflow: hidden;
   position: relative;
   text-align: left;
-  background: #1b1c20;
+  background: var(--panel);
 }
 .mc img {
   width: 100%;
@@ -1295,7 +1296,7 @@ button {
   height: 22px;
   border-radius: 6px;
   margin-left: -4px;
-  box-shadow: 0 0 0 2px #0c0c0e;
+  box-shadow: 0 0 0 2px var(--panel);
 }
 .row .who {
   display: flex;
@@ -1425,7 +1426,7 @@ button {
   border-radius: 14px;
   overflow: hidden;
   text-align: left;
-  background: #09090a;
+  background: var(--bg);
   transition:
     border-color 0.15s,
     transform 0.15s;
@@ -1444,7 +1445,7 @@ button {
   width: 100%;
   aspect-ratio: 1;
   display: block;
-  background: #000;
+  background: var(--bg);
 }
 .sl {
   padding: 12px 14px 14px;
@@ -1532,7 +1533,7 @@ button {
   display: flex;
   flex-direction: column;
   z-index: 12;
-  background: #121214;
+  background: var(--panel);
 }
 .lmenu button {
   height: 34px;
@@ -1620,7 +1621,7 @@ button {
   .glass {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
-    background: #17181b;
+    background: var(--panel);
   }
   .tl,
   .tr,
