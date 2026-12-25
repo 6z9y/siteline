@@ -1,0 +1,256 @@
+/* Landing page */
+.landing {
+  --red: #ff4655;
+  --navy: #0f1923;
+  --bone: #ece8e1;
+  --head: "Barlow Condensed", "Arial Narrow", "Geist", system-ui, sans-serif;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow-y: auto;
+  background: var(--bone);
+  color: var(--navy);
+  font-size: 16px;
+  line-height: 1.55;
+}
+.landing :focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
+.lnavy :focus-visible {
+  outline-color: var(--bone);
+}
+.lwrap {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-left: max(20px, 4vw, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, 4vw, env(safe-area-inset-right, 0px));
+}
+.landing h1,
+.landing h2,
+.landing h3 {
+  font-family: var(--head);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.lred {
+  background: var(--red);
+}
+.lnav {
+  display: flex;
+  align-items: center;
+  height: calc(76px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.lnav .brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  font: 700 25px/1 var(--head);
+}
+
+.lhero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+  padding-top: 12px;
+  padding-bottom: 56px;
+}
+.lhero h1 {
+  font-size: clamp(42px, 5.6vw, 76px);
+  line-height: 0.95;
+}
+.lhero p {
+  margin: 22px 0 28px;
+  max-width: 40ch;
+  font-size: 18px;
+  font-weight: 500;
+}
+.lcta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lbtn {
+  min-height: 48px;
+  padding: 0 22px;
+  border: 2px solid var(--navy);
+  background: var(--navy);
+  color: var(--bone);
+  font-weight: 600;
+  font-size: 16px;
+}
+.lbtn:hover {
+  background: #22303d;
+}
+.lbtn.line {
+  background: transparent;
+  color: var(--navy);
+}
+.lbtn.line:hover {
+  background: var(--navy);
+  color: var(--bone);
+}
+.lnav .lbtn {
+  min-height: 44px;
+  padding: 0 16px;
+}
+
+/* Playable demo board */
+.ldemo {
+  margin: 0;
+  background: var(--navy);
+  color: var(--bone);
+}
+.ldemo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ldemo figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 16px;
+  padding: 12px 18px 14px;
+  font-size: 14px;
+}
+.ldemo figcaption span {
+  color: #b4bcc2;
+}
+.demo-site {
+  font: 700 52px var(--head);
+  fill: var(--bone);
+  fill-opacity: 0.35;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+.demo-range {
+  fill: var(--ally);
+  fill-opacity: 0.2;
+  stroke: var(--ally);
+  stroke-width: 2;
+  pointer-events: none;
+}
+.demo-route {
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 6;
+  pointer-events: none;
+}
+.demo-item {
+  cursor: grab;
+  touch-action: none;
+}
+.demo-item:active {
+  cursor: grabbing;
+}
+.demo-item:focus {
+  outline: none;
+}
+.demo-item:focus-visible .demo-ring {
+  stroke: var(--bone);
+  stroke-width: 7;
+}
+.demo-ring {
+  fill: var(--navy);
+  stroke: var(--ally);
+  stroke-width: 4;
+}
+
+.lmaps {
+  padding-block: clamp(44px, 6vw, 80px);
+}
+.landing h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  margin-bottom: 24px;
+}
+.lgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  gap: 10px;
+}
+.lgrid button {
+  position: relative;
+  height: 112px;
+  overflow: hidden;
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+}
+.lgrid img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+.lgrid button:hover img {
+  transform: scale(1.05);
+}
+.lgrid span {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 5px 12px 6px;
+  background: var(--navy);
+  font: 700 21px/1 var(--head);
+}
+.lgrid button:hover span {
+  background: var(--red);
+  color: var(--navy);
+}
+
+.lnavy {
+  background: var(--navy);
+  color: var(--bone);
+}
+.lfacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px clamp(28px, 4vw, 60px);
+  padding-block: clamp(44px, 6vw, 76px);
+}
+.lfacts h3 {
+  font-size: 29px;
+}
+.lfacts p {
+  margin: 12px 0 0;
+  color: #c3c8ca;
+}
+.lfoot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 24px;
+  padding-block: 20px calc(84px + env(safe-area-inset-bottom, 0px));
+  color: #9aa5ad;
+  font-size: 13px;
+}
+
+@media (max-width: 860px) {
+  .lhero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 36px;
+  }
+  .lfacts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .lgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lgrid button {
+    height: 92px;
+  }
+}
