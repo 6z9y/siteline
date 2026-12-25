@@ -1537,7 +1537,7 @@
     }
     try {
       await navigator.clipboard.writeText(u);
-      toast(u.length > 1900 ? "Link copied · it's long and may get cut off in Discord" : "Link copied");
+      toast(u.length > 1900 ? "Copied, send it to your team · it's long and may get cut off in Discord" : "Copied, send it to your team");
     } catch {
       toast("Couldn't copy. Link: " + u.slice(0, 80) + "…");
     }
